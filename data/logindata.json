@@ -1,0 +1,7 @@
+[
+    {"email1": "admin", "password1": "Admin123", "expectSuccess": true },
+    { "email2": "admin", "password2": "asdasd123", "expectSuccess": false },
+    { "email3": "ardhi", "password3": "Admin123", "expectSuccess": false },
+    { "email4": "ardhi", "password4": "asdasd123", "expectSuccess": false }
+]
+
